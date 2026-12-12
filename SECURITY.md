@@ -19,8 +19,8 @@ account over OAuth in your browser; the authorization server is `https://clerk.p
 Build registers itself as an OAuth client during sign-in and keeps the token in
 `~/.grok/mcp_credentials.json`.
 
-A signed-in connection can call six tools: `ask_user`, `wait_for_answer`, `cancel_question`,
-`propose_scope`, `send_notification` and `schedule_reminder`. It cannot read or change policies,
+A signed-in connection can call seven tools: `ask_user`, `wait_for_answer`, `cancel_question`,
+`propose_scope`, `send_notification`, `schedule_reminder` and `list_questions`. It cannot read or change policies,
 subscribers, campaigns or API keys.
 
 ## What Grok Build sends
