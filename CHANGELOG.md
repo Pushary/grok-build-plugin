@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.5
+
+- `pushary` skill 0.14.1, from 0.14.0: the Mac branch points to Branch 4 for the command line, which Branch 3 became when the Windows app branch was added.
+
+## 0.1.4
+
+- `pushary` skill 0.14.0, from 0.13.7: offers the Pushary Windows app on Windows, sends clients with no shell to their connector, offers setup once when Pushary is missing, and lists the current plans.
+
 ## 0.1.3
 
 - `pushary` skill 0.13.7, from 0.13.6: every Pushary command it gives is written `npx -y pushary@latest …`, and `npx.cmd -y pushary@latest …` in PowerShell, so npm installs the CLI without stopping to ask "Ok to proceed? (y)".
