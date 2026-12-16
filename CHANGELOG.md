@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6
+
+- The plugin description says that if you miss the push, Pushary can call you and take your answer by voice. No skill or connector changes.
+
 ## 0.1.5
 
 - `pushary` skill 0.14.1, from 0.14.0: the Mac branch points to Branch 4 for the command line, which Branch 3 became when the Windows app branch was added.
