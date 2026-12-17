@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7
+
+- `pushary` skill 0.14.2, from 0.14.1: `ask_user` takes PDFs, recordings and a video uploaded with `prepare_attachment`, and links written as https URLs or [label](https://...) open when tapped.
+
 ## 0.1.6
 
 - The plugin description says that if you miss the push, Pushary can call you and take your answer by voice. No skill or connector changes.
